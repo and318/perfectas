@@ -1,0 +1,33 @@
+# Documentos internos (costos y notas, no son para la clienta)
+PLAN.md
+/privado/
+
+# Claves y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*
+
+# Datos de clientas, pedidos y respaldos
+*.csv
+*.xlsx
+*.sql
+*.sql.gz
+*.sqlite
+*.db
+
+# Configuración local
+.claude/
+.vscode/
+.idea/
+
+# Sistema, dependencias y temporales
+.DS_Store
+node_modules/
+*.log
+*.zip
